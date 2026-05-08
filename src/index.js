@@ -15,11 +15,15 @@ const arrGroups = [
     "FM2022-1",
 ];
 
-for (const group of arrGroups) {
-    const reg = /^(FD|FE|FM|fd|fe|fm)20\d{2}(-\d+)?$/;
-    if (reg.test(group)) {
-        console.log(`Success:${group}`);
-    } else {
-        console.log(`Error:${group}`);
+function checkGroups(arrGroups){
+    for (const group of arrGroups) {
+        const reg = /^(FD|FE|FM|fd|fe|fm)20\d{2}(-\d+)?$/;
+        if (reg.test(group)) {
+            console.log(`Success:${group}`);
+        } else {
+            console.log(`Error:${group}`);
+        }
     }
 }
+
+checkGroups(arrGroups);
